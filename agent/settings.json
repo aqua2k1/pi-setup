@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.6.0",
+  "lastChangelogVersion": "1.7.0",
   "theme": "gruvbox",
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-6.1-sol",
@@ -34,11 +34,16 @@
     "openai-codex/gpt-6-astra"
   ],
   "tuiMode": "fullscreen",
-  "showCacheMissNotices": true,
   "cacheWarming": "streaming",
   "deviceId": "c59a1eb8-f442-47ab-a7e8-73edf23be617",
   "transport": "auto",
   "extensions": [
     "+builtin:tool-search"
-  ]
+  ],
+  "notices": {
+    "cacheMisses": true,
+    "cacheWarming": true,
+    "compactionCosts": true,
+    "reasoningDrops": true
+  }
 }

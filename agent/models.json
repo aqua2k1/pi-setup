@@ -9,6 +9,50 @@
           "contextWindow": 1000000
         }
       }
+    },
+    "team-mgr": {
+       "name": "课题组 AI 网关",
+       "baseUrl": "https://url.team-mgr.workers.dev/cliproxyapi/v1",
+       "api": "openai-completions",
+       "compat": {
+         "supportsReasoningEffort": true,
+         "thinkingFormat": "openai"
+       },
+       "models": [
+         {
+           "id": "qwen3-14b",
+           "name": "qwen3-14b",
+           "reasoning": true,
+           "thinkingLevelMap": {
+             "off": null,
+             "minimal": null,
+             "low": "low",
+             "medium": "medium",
+             "high": "high",
+             "xhigh": null,
+             "max": null
+           },
+           "contextWindow": 40960,
+           "maxTokens": 16384,
+           "input": ["text"]
+         },
+         {
+            "id": "qwen3.8-flash-next",
+            "name": "qwen3.8-flash-next",
+            "reasoning": true,
+            "thinkingLevelMap": {
+              "off": "none",
+              "minimal": null,
+              "low": "low",
+              "medium": "medium",
+              "high": "high",
+              "xhigh": null,
+              "max": null
+            },
+            "contextWindow": 262144,
+            "input": ["text", "image"]
+          }
+      ]
     }
   }
 }
