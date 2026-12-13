@@ -1,4 +1,5 @@
 ---
+
 description: 生成英文学术论文周报（预印本 / 录用 / 热度），按主题过滤；顶会动态发现
 argument-hint: "<主题> [时间范围] [Top-N，默认 35，建议 30–40]"
 ---
@@ -280,8 +281,8 @@ get_subagent_result(agent_id: $ID_C7, wait: true)
 
 #### 去重键（按优先级）
 
-1. arXiv id  
-2. DOI  
+1. arXiv id
+2. DOI
 3. 归一化标题（小写、去标点、压缩空白）
 
 合并字段：同一论文可同时有 arXiv 链接、DOI、venue、HF upvotes、cited_by_count、付费 venue 摘要来源。

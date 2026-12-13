@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.7.0",
+  "lastChangelogVersion": "1.10.0",
   "theme": "gruvbox",
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-6.1-sol",
@@ -45,5 +45,6 @@
     "cacheWarming": true,
     "compactionCosts": true,
     "reasoningDrops": true
-  }
+  },
+  "radiusIntroShown": true
 }

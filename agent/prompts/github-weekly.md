@@ -1,4 +1,5 @@
 ---
+
 description: 生成 GitHub 社区周活动报告（PR / Issue / Release），按主题过滤
 argument-hint: "<主题> [时间范围] [Top-N，默认 35，建议 30–40]"
 ---

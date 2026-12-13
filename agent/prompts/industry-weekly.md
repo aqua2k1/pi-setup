@@ -1,4 +1,5 @@
 ---
+
 description: 生成垂直行业周报，核心人物一手观点优先；按主题过滤
 argument-hint: "<主题> [时间范围] [Top-N，默认 35，建议 30–40]"
 ---
@@ -49,6 +50,7 @@ argument-hint: "<主题> [时间范围] [Top-N，默认 35，建议 30–40]"
 所有 prompt 必须显式带上主题与时间窗，禁止搜成无关行业。
 
 **Agent B1 — 核心人物一手观点（英文）**
+
 ```
 subagent_type: "websearch"
 description: "基线-人物观点-EN"
@@ -63,6 +65,7 @@ run_in_background: true
 ```
 
 **Agent B2 — 核心人物一手观点（中文及亚洲）**
+
 ```
 subagent_type: "websearch"
 description: "基线-人物观点-ZH"
@@ -77,6 +80,7 @@ run_in_background: true
 ```
 
 **Agent B3 — 产品发布与重大更新**
+
 ```
 subagent_type: "websearch"
 description: "基线-产品更新"
@@ -91,6 +95,7 @@ run_in_background: true
 ```
 
 **Agent B4 — 公司战略、组织与市场动作**
+
 ```
 subagent_type: "websearch"
 description: "基线-战略组织"
@@ -103,6 +108,7 @@ run_in_background: true
 ```
 
 **Agent B5 — 行业分析与争议**
+
 ```
 subagent_type: "websearch"
 description: "基线-分析争议"
